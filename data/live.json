@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T17:51:16.661609+09:00",
+  "updated_at": "2026-12-06T17:37:06.680913+09:00",
   "window": {
-    "start": "2026-10-06",
-    "end": "2026-12-05"
+    "start": "2026-10-07",
+    "end": "2026-12-06"
   },
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "sources": {
     "soco": {
       "name": "청년안심주택",
@@ -14,9 +14,9 @@
       "foot_url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/list.do?menuNo=400008",
       "listings": [],
       "scrape_status": {
-        "ok": true,
-        "note": "0 rows parsed — layout may have changed, check parser",
-        "checked_at": "2026-12-05T17:51:16.661609+09:00",
+        "ok": false,
+        "note": "HTTPSConnectionPool(host='soco.seoul.go.kr', port=443): Max retries exceeded with url: /youth/bbs/BMSR00015/list.do?menuNo=400008 (Caused by ConnectTimeoutError(<HTTPSConnection(host='soco.seoul.go.kr', port=443) at 0x7bec35a574d0>, 'Connection to soco.seoul.go.kr timed out. (connect timeout=20)'))",
+        "checked_at": "2026-12-06T17:37:06.680913+09:00",
         "candidates": 0
       }
     },
@@ -399,7 +399,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-05T17:51:16.661609+09:00",
+        "checked_at": "2026-12-06T17:37:06.680913+09:00",
         "candidates": 7
       }
     },
@@ -2012,7 +2012,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-05T17:51:16.661609+09:00",
+        "checked_at": "2026-12-06T17:37:06.680913+09:00",
         "candidates": 3
       }
     }
