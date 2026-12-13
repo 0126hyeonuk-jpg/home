@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:25:17.399828+09:00",
+  "updated_at": "2026-12-13T23:13:11.433971+09:00",
   "window": {
     "start": "2026-10-14",
     "end": "2026-12-13"
@@ -16,7 +16,7 @@
       "scrape_status": {
         "ok": true,
         "note": "0 rows parsed — layout may have changed, check parser",
-        "checked_at": "2026-12-13T00:25:17.399828+09:00",
+        "checked_at": "2026-12-13T23:13:11.433971+09:00",
         "candidates": 0
       }
     },
@@ -399,7 +399,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-13T00:25:17.399828+09:00",
+        "checked_at": "2026-12-13T23:13:11.433971+09:00",
         "candidates": 7
       }
     },
@@ -1832,7 +1832,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-13T00:25:17.399828+09:00",
+        "checked_at": "2026-12-13T23:13:11.433971+09:00",
         "candidates": 3
       }
     }
