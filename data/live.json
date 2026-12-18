@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T15:56:00.459421+09:00",
+  "updated_at": "2026-12-18T15:20:04.284165+09:00",
   "window": {
-    "start": "2026-10-18",
-    "end": "2026-12-17"
+    "start": "2026-10-19",
+    "end": "2026-12-18"
   },
-  "today": "2026-12-17",
+  "today": "2026-12-18",
   "sources": {
     "soco": {
       "name": "청년안심주택",
@@ -16,7 +16,7 @@
       "scrape_status": {
         "ok": true,
         "note": "0 rows parsed — layout may have changed, check parser",
-        "checked_at": "2026-12-17T15:56:00.459421+09:00",
+        "checked_at": "2026-12-18T15:20:04.284165+09:00",
         "candidates": 0
       }
     },
@@ -399,7 +399,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-17T15:56:00.459421+09:00",
+        "checked_at": "2026-12-18T15:20:04.284165+09:00",
         "candidates": 2
       }
     },
@@ -448,7 +448,7 @@
         },
         {
           "id": "sh-auto-7df40417",
-          "date": "2026.12.14",
+          "date": "2026.12.15",
           "title": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
           "status": null,
           "verified": false,
@@ -1652,8 +1652,8 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-17T15:56:00.459421+09:00",
-        "candidates": 4
+        "checked_at": "2026-12-18T15:20:04.284165+09:00",
+        "candidates": 2
       }
     }
   },
