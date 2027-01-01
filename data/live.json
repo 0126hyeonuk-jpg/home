@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T16:44:52.817401+09:00",
+  "updated_at": "2027-01-01T16:55:46.580954+09:00",
   "window": {
-    "start": "2026-11-01",
-    "end": "2026-12-31"
+    "start": "2026-11-02",
+    "end": "2027-01-01"
   },
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "sources": {
     "soco": {
       "name": "청년안심주택",
@@ -16,7 +16,7 @@
       "scrape_status": {
         "ok": true,
         "note": "0 rows parsed — layout may have changed, check parser",
-        "checked_at": "2026-12-31T16:44:52.817401+09:00",
+        "checked_at": "2027-01-01T16:55:46.580954+09:00",
         "candidates": 0
       }
     },
@@ -507,7 +507,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-31T16:44:52.817401+09:00",
+        "checked_at": "2027-01-01T16:55:46.580954+09:00",
         "candidates": 4
       }
     },
@@ -1760,7 +1760,7 @@
       "scrape_status": {
         "ok": true,
         "note": null,
-        "checked_at": "2026-12-31T16:44:52.817401+09:00",
+        "checked_at": "2027-01-01T16:55:46.580954+09:00",
         "candidates": 5
       }
     }
